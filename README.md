@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="arxlo banner" width="100%">
+</p>
+
 # Arxlo
 
 **A native research reader for papers, public-domain books, and articles.**
